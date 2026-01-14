@@ -1,0 +1,425 @@
+{
+  "abi": [
+    {
+      "inputs": [],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "uint256",
+          "name": "id",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "string",
+          "name": "maSinhVien",
+          "type": "string"
+        },
+        {
+          "indexed": false,
+          "internalType": "string",
+          "name": "loaiGopY",
+          "type": "string"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "nguoiGui",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "thoiGianTao",
+          "type": "uint256"
+        }
+      ],
+      "name": "FeedbackCreated",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "uint256",
+          "name": "id",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "enum StudentFeedback.TrangThai",
+          "name": "trangThaiMoi",
+          "type": "uint8"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "nguoiCapNhat",
+          "type": "address"
+        }
+      ],
+      "name": "FeedbackStatusUpdated",
+      "type": "event"
+    },
+    {
+      "inputs": [],
+      "name": "admin",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "name": "allFeedbacks",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "id",
+          "type": "uint256"
+        },
+        {
+          "internalType": "string",
+          "name": "maSinhVien",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "loaiGopY",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "noiDung",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "linkHinhAnh",
+          "type": "string"
+        },
+        {
+          "internalType": "enum StudentFeedback.TrangThai",
+          "name": "trangThai",
+          "type": "uint8"
+        },
+        {
+          "internalType": "uint256",
+          "name": "thoiGianTao",
+          "type": "uint256"
+        },
+        {
+          "internalType": "address",
+          "name": "nguoiGui",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "_adminMoi",
+          "type": "address"
+        }
+      ],
+      "name": "changeAdmin",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "string",
+          "name": "_maSinhVien",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "_loaiGopY",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "_noiDung",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "_linkHinhAnh",
+          "type": "string"
+        }
+      ],
+      "name": "createFeedback",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "feedbackCounter",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "name": "feedbackIdToIndex",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "getAllFeedbacks",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "id",
+              "type": "uint256"
+            },
+            {
+              "internalType": "string",
+              "name": "maSinhVien",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "loaiGopY",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "noiDung",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "linkHinhAnh",
+              "type": "string"
+            },
+            {
+              "internalType": "enum StudentFeedback.TrangThai",
+              "name": "trangThai",
+              "type": "uint8"
+            },
+            {
+              "internalType": "uint256",
+              "name": "thoiGianTao",
+              "type": "uint256"
+            },
+            {
+              "internalType": "address",
+              "name": "nguoiGui",
+              "type": "address"
+            }
+          ],
+          "internalType": "struct StudentFeedback.Feedback[]",
+          "name": "",
+          "type": "tuple[]"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "_id",
+          "type": "uint256"
+        }
+      ],
+      "name": "getFeedbackById",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "id",
+              "type": "uint256"
+            },
+            {
+              "internalType": "string",
+              "name": "maSinhVien",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "loaiGopY",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "noiDung",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "linkHinhAnh",
+              "type": "string"
+            },
+            {
+              "internalType": "enum StudentFeedback.TrangThai",
+              "name": "trangThai",
+              "type": "uint8"
+            },
+            {
+              "internalType": "uint256",
+              "name": "thoiGianTao",
+              "type": "uint256"
+            },
+            {
+              "internalType": "address",
+              "name": "nguoiGui",
+              "type": "address"
+            }
+          ],
+          "internalType": "struct StudentFeedback.Feedback",
+          "name": "",
+          "type": "tuple"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "enum StudentFeedback.TrangThai",
+          "name": "_trangThai",
+          "type": "uint8"
+        }
+      ],
+      "name": "getFeedbacksByStatus",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "id",
+              "type": "uint256"
+            },
+            {
+              "internalType": "string",
+              "name": "maSinhVien",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "loaiGopY",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "noiDung",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "linkHinhAnh",
+              "type": "string"
+            },
+            {
+              "internalType": "enum StudentFeedback.TrangThai",
+              "name": "trangThai",
+              "type": "uint8"
+            },
+            {
+              "internalType": "uint256",
+              "name": "thoiGianTao",
+              "type": "uint256"
+            },
+            {
+              "internalType": "address",
+              "name": "nguoiGui",
+              "type": "address"
+            }
+          ],
+          "internalType": "struct StudentFeedback.Feedback[]",
+          "name": "",
+          "type": "tuple[]"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "getTotalFeedbacks",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "_id",
+          "type": "uint256"
+        },
+        {
+          "internalType": "enum StudentFeedback.TrangThai",
+          "name": "_trangThaiMoi",
+          "type": "uint8"
+        }
+      ],
+      "name": "updateStatus",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ]
+}
