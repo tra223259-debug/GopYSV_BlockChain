@@ -1,0 +1,30 @@
+{
+  "name": "gopysg-blockchain",
+  "version": "1.0.0",
+  "description": "Hệ thống quản lý góp ý sinh viên trên Blockchain",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js",
+    "deploy:localhost": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:hoodi": "hardhat run scripts/deploy.js --network hoodi",
+    "node": "hardhat node",
+    "test": "hardhat test"
+  },
+  "keywords": [
+    "blockchain",
+    "solidity",
+    "hardhat",
+    "smart-contract"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "dotenv": "^17.2.3"
+  }
+}
